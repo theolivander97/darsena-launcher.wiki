@@ -9,6 +9,9 @@
 - [[Cuenta de GitHub|Cuenta-de-GitHub]]
 - [[Pedir un juego|Pedir-un-juego]]
 
+**Autores de ports**
+- [[Subir un port|Subir-un-port]]
+
 **Mantenedor**
 - [[Guía del catálogo|Guia-del-catalogo]]
 
