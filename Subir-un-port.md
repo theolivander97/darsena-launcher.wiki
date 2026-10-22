@@ -7,7 +7,7 @@ estándares de calidad, entra en el catálogo para todos los jugadores.
 
 - **Ser autor del port.** Solo puedes subir repositorios de GitHub de los que seas **dueño o colaborador**. Dársena lo
   comprueba con tu cuenta.
-- **Una release con build de Windows** (`.zip` o `.exe`) publicada en GitHub. Es lo que descargarán los jugadores.
+- **Algo que instalar:** una release con build de Windows (`.zip` o `.exe`) publicada en GitHub, o la aplicación del port (`.exe` o `.bat`) en la raíz del repositorio. En este caso Dársena instala el código de la rama principal, y si hay un instalador que prepara el juego con los datos del jugador (por ejemplo, un recompilador), JUGAR lo abre la primera vez.
 - **Sin archivos del juego original.** Ni ROMs, ni ISOs, ni BIOS, ni assets extraídos: cada jugador usa su propia copia.
 - **Que sea un juego.** Por ahora el catálogo solo admite ports de juegos: no herramientas, editores ni emuladores.
 
@@ -42,6 +42,7 @@ port, en la sección *Del autor del port*. Cada vez que lo cambies, la ficha se 
   ],
   "trailers": ["https://www.youtube.com/watch?v=XXXXXXXXXXX"],
   "website": "https://usuario.github.io/mi-port",
+  "support": ["https://ko-fi.com/usuario", "https://github.com/sponsors/usuario"],
   "needsNote": {
     "es": "Necesita la ISO NTSC-U v1.0.",
     "en": "Needs the NTSC-U v1.0 ISO."
@@ -55,6 +56,7 @@ port, en la sección *Del autor del port*. Cada vez que lo cambies, la ficha se 
 | `screenshots` | Capturas del port, con enlaces `https://`. | 8 |
 | `trailers` | Vídeos de YouTube (enlace o id). | 3 |
 | `website` | Web del proyecto (`https://`). | — |
+| `support` | Enlaces para apoyarte: Ko-fi, Patreon, GitHub Sponsors, PayPal… Salen como botones «Apoyar al autor» en la ficha. | 4 enlaces `https://` |
 | `needsNote` | Aclaración sobre los datos que pide (región, versión…). | 300 caracteres |
 
 Todo es opcional. Los campos que no estén en la tabla se ignoran. Si la ficha de un autor incumple las normas, el autor de

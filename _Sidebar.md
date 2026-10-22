@@ -11,6 +11,7 @@
 
 **Autores de ports**
 - [[Subir un port|Subir-un-port]]
+- [[Subir un mod al Taller|Taller]]
 
 **Mantenedor**
 - [[Guía del catálogo|Guia-del-catalogo]]
